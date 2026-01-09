@@ -1,0 +1,31 @@
+# Unreal Engine build artifacts
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+.vs/
+.vscode/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Unreal Engine specific
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# Only ignore User settings
+Saved/Config/CrashReportClient/
+Saved/Config/*/EditorPerProjectUserSettings.ini
+Saved/Config/*/Hardware.ini
+Saved/Config/*/Scalability.ini
+
+# Ignore plugin binaries
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
